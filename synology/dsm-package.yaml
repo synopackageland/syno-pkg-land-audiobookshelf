@@ -1,12 +1,12 @@
 schema: 2
 package: SynoPkgAudiobookshelf
 version: 2.38.0
-build: 1
+build: 2
 displayname: Audiobookshelf
 description: Organize and listen to your audiobooks and podcasts
 maintainer: advplyr
 metadata:
-  changelog: {"en": "Update to Audiobookshelf 2.38.0 with library scan and access control fixes", "zh-TW": "更新至 Audiobookshelf 2.38.0，修正媒體庫掃描與存取控制問題", "zh-CN": "更新至 Audiobookshelf 2.38.0，修复媒体库扫描与访问控制问题", "ja": "Audiobookshelf 2.38.0 に更新（ライブラリースキャンとアクセス制御の問題を修正）", "ko": "Audiobookshelf 2.38.0으로 업데이트(라이브러리 스캔 및 액세스 제어 문제 수정)", "de": "Auf Audiobookshelf 2.38.0 mit Korrekturen für Bibliotheksscan und Zugriffskontrolle aktualisieren", "fr": "Mise à jour vers Audiobookshelf 2.38.0 avec corrections de l’analyse de bibliothèque et du contrôle d’accès", "es": "Actualización a Audiobookshelf 2.38.0 con correcciones del análisis de la biblioteca y del control de acceso", "it": "Aggiornamento a Audiobookshelf 2.38.0 con correzioni alla scansione della libreria e al controllo degli accessi"}
+  changelog: {"en": "Fix the empty shared-folder list in the install wizard on DSM 7.2.1", "zh-TW": "修正 DSM 7.2.1 安裝精靈的共用資料夾清單空白問題", "zh-CN": "修复 DSM 7.2.1 安装向导中的共享文件夹列表空白问题", "ja": "DSM 7.2.1 のインストールウィザードで共有フォルダーの一覧が空になる問題を修正", "ko": "DSM 7.2.1 설치 마법사에서 공유 폴더 목록이 비어 있는 문제 수정", "de": "Leere Liste der freigegebenen Ordner im Installationsassistenten unter DSM 7.2.1 beheben", "fr": "Corriger la liste vide des dossiers partagés dans l’assistant d’installation sous DSM 7.2.1", "es": "Corregir la lista vacía de carpetas compartidas en el asistente de instalación de DSM 7.2.1", "it": "Correggere l’elenco vuoto delle cartelle condivise nella procedura guidata di installazione su DSM 7.2.1"}
   maintainer_url: https://github.com/advplyr/audiobookshelf
   distributor: Syno Package Land
   distributor_url: https://synopkgland.com/

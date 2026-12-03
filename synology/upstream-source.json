@@ -3,6 +3,6 @@
   "commit": "1430c9fc642d586ff91c8d4cbed20aab2c47e473",
   "source_tree": "f7280279b99d0fc1e7e8ba7d9758e038f2ecc591",
   "checkout_commit": "8b03d22876a42be8b99167508e2af516a79fc448",
-  "build": 1,
+  "build": 2,
   "checkout_note": "The existing fork main follows upstream master beyond this release. Packaging does not change that upstream tree; the official image uses the exact release commit."
 }

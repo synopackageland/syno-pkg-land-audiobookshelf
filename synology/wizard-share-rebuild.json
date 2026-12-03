@@ -1,0 +1,63 @@
+{
+  "package": "SynoPkgAudiobookshelf",
+  "previousVersion": "2.38.0-0001",
+  "version": "2.38.0-0002",
+  "upstream": "2.38.0",
+  "cli": "0.54.17",
+  "sdk": "0.53.25",
+  "sdkChanged": false,
+  "uiChanged": false,
+  "templates": "0.41.5",
+  "cliTemplates": "0.44.2",
+  "goToolchain": "go1.26.10",
+  "architectures": [
+    "x86_64"
+  ],
+  "images": [
+    {
+      "source": "docker.io/advplyr/audiobookshelf:2.38.0@sha256:60064c23f32fd9099fd39e82c5132c51701d1221135bbca04cd099b589e1edc3",
+      "reference": "docker.io/advplyr/audiobookshelf@sha256:9bea16b9d1808a117b8a0420182d63961a1792ca4bf07c75114e42106a17a495"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "SynoPkgAudiobookshelf-2.38.0-0002-x86_64.spk",
+      "sha256": "4b69fbbe9638565a71acd7e8ab37df5f6f2ced1a9a6c893e0b2bf4975eff737f",
+      "size": 38618624
+    }
+  ],
+  "fix": "The legacy shared-folder combobox on DSM 7.2.1 renders folder names and explains an empty or failed list.",
+  "validation": {
+    "renderCheck": "passed",
+    "check": "passed",
+    "build": "passed",
+    "inspect": {
+      "passed": true,
+      "findings": [],
+      "dsmOk": true,
+      "dsmWarnings": []
+    },
+    "wizardArtifact": {
+      "status": "passed",
+      "scope": "Static readback of the legacy folder renderer in all nine install wizard locales"
+    },
+    "publicScan": {
+      "status": "passed",
+      "scope": [
+        "synology/",
+        "decoded SPK members including package.tgz"
+      ],
+      "externalDenylist": true
+    },
+    "tests": "App test suites were outside this toolchain-only rebuild scope",
+    "nasInstalls": null
+  },
+  "approvalRetention": {
+    "status": "unknown",
+    "cliReported": "required",
+    "baselineSha256": "1ec19dce5bcde67af912d020d03fca16a5a9f09b36ba3c5b22a8402197c2992e",
+    "resourceSha256InBothArchives": "c93eb979ced294456e7c4cb810a47505d96f7059d460adf94944fc6d36cb396f",
+    "privilegeSha256InBothArchives": "14a38d068c87a5d4dc900237a3d21a6b7ce40bda0bce5ca2714a8c1817d9fecb",
+    "reason": "CLI 0.54.17 reports removal of data-share, docker-project and web-config because the current container inspection omits the resource inventory that the baseline inspection reads. The two archives have byte-identical conf/resource and conf/privilege. DSM upgrade approval was not exercised."
+  }
+}
