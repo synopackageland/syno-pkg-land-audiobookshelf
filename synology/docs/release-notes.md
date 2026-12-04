@@ -1,5 +1,17 @@
 # Release notes
 
+## 2.38.0-0003
+
+- en: Fix an empty shared folder list in the installation and upgrade wizards on DSM 7.2.1
+- zh-TW: 修正 DSM 7.2.1 安裝與升級精靈的共用資料夾清單空白問題
+- zh-CN: 修复 DSM 7.2.1 安装和升级向导中的共享文件夹列表空白问题
+- ja: DSM 7.2.1 のインストールおよびアップグレードウィザードで共有フォルダー一覧が空になる問題を修正
+- ko: DSM 7.2.1 설치 및 업그레이드 마법사에서 공유 폴더 목록이 비어 있는 문제 수정
+- de: Fehler mit leerer Liste freigegebener Ordner in den Installations- und Upgrade-Assistenten unter DSM 7.2.1 behoben
+- fr: Correction de la liste vide des dossiers partagés dans les assistants d’installation et de mise à niveau sous DSM 7.2.1
+- es: Se corrige la lista vacía de carpetas compartidas en los asistentes de instalación y actualización de DSM 7.2.1
+- it: Corretto l’elenco vuoto delle cartelle condivise nelle procedure guidate di installazione e aggiornamento su DSM 7.2.1
+
 ## 2.38.0-0002
 
 - en: Fix the empty shared-folder list in the install wizard on DSM 7.2.1
