@@ -1,9 +1,9 @@
 {
   "package": "SynoPkgAudiobookshelf",
-  "previousVersion": "2.38.0-0001",
-  "version": "2.38.0-0002",
+  "previousVersion": "2.38.0-0002",
+  "version": "2.38.0-0003",
   "upstream": "2.38.0",
-  "cli": "0.54.17",
+  "cli": "0.54.20",
   "sdk": "0.53.25",
   "sdkChanged": false,
   "uiChanged": false,
@@ -21,12 +21,12 @@
   ],
   "artifacts": [
     {
-      "name": "SynoPkgAudiobookshelf-2.38.0-0002-x86_64.spk",
-      "sha256": "4b69fbbe9638565a71acd7e8ab37df5f6f2ced1a9a6c893e0b2bf4975eff737f",
-      "size": 38618624
+      "name": "SynoPkgAudiobookshelf-2.38.0-0003-x86_64.spk",
+      "sha256": "d9a004300d4a306c65af3276c498b888721022b8bfcd8d3df6a38c6d3d502333",
+      "size": 38632448
     }
   ],
-  "fix": "The legacy shared-folder combobox on DSM 7.2.1 renders folder names and explains an empty or failed list.",
+  "fix": "The legacy shared-folder list in the install and upgrade wizards uses activate_v2 and shows distinct loading, empty and failure states.",
   "validation": {
     "renderCheck": "passed",
     "check": "passed",
@@ -39,7 +39,24 @@
     },
     "wizardArtifact": {
       "status": "passed",
-      "scope": "Static readback of the legacy folder renderer in all nine install wizard locales"
+      "hook": "activate_v2",
+      "field": "media",
+      "scope": [
+        "install",
+        "upgrade"
+      ],
+      "locales": [
+        "en",
+        "zh-TW",
+        "zh-CN",
+        "ja",
+        "ko",
+        "de",
+        "fr",
+        "es",
+        "it"
+      ],
+      "legacyPayloadsChecked": 45
     },
     "publicScan": {
       "status": "passed",
@@ -47,17 +64,17 @@
         "synology/",
         "decoded SPK members including package.tgz"
       ],
-      "externalDenylist": true
+      "externalDenylist": true,
+      "npmRegistry": "https://registry.npmjs.org/"
     },
-    "tests": "App test suites were outside this toolchain-only rebuild scope",
+    "tests": "Toolchain rebuild with static artifact validation",
     "nasInstalls": null
   },
   "approvalRetention": {
     "status": "unknown",
-    "cliReported": "required",
-    "baselineSha256": "1ec19dce5bcde67af912d020d03fca16a5a9f09b36ba3c5b22a8402197c2992e",
+    "baselineSha256": "4b69fbbe9638565a71acd7e8ab37df5f6f2ced1a9a6c893e0b2bf4975eff737f",
     "resourceSha256InBothArchives": "c93eb979ced294456e7c4cb810a47505d96f7059d460adf94944fc6d36cb396f",
     "privilegeSha256InBothArchives": "14a38d068c87a5d4dc900237a3d21a6b7ce40bda0bce5ca2714a8c1817d9fecb",
-    "reason": "CLI 0.54.17 reports removal of data-share, docker-project and web-config because the current container inspection omits the resource inventory that the baseline inspection reads. The two archives have byte-identical conf/resource and conf/privilege. DSM upgrade approval was not exercised."
+    "reason": "Cannot determine whether approval can be retained: a valid, matching baseline SPK and executor inventory are required."
   }
 }
